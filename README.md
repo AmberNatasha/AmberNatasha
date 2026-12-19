@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2F855A&height=220&section=header&text=Amber%20Bustos&fontSize=46&fontColor=ffffff&fontAlignY=36&animation=fadeIn" alt="Encabezado de Amber Bustos" />
 
-### Ingeniería en Sistemas Computacionales · Resolución de problemas · Desarrollo de software · Datos & BI
+### Ingeniería en Sistemas Computacionales · Resolución de problemas · Desarrollo de software · Datos & POWER BI
 
 **Me gusta entender los problemas, encontrar soluciones prácticas con las herramientas adecuadas y cuidar la calidad en cada detalle.**
 
 [![Software](https://img.shields.io/badge/Software-Development-1A365D?style=for-the-badge)](#)
 [![Problem Solving](https://img.shields.io/badge/Problem-Solving-2C5364?style=for-the-badge)](#)
-[![Data & BI](https://img.shields.io/badge/Data-%26_BI-2F855A?style=for-the-badge)](#)
+[![Data & POWER BI](https://img.shields.io/badge/Data-%26_POWER_BI-2F855A?style=for-the-badge)](#)
 [![Quality](https://img.shields.io/badge/Quality-Minded-38A169?style=for-the-badge)](#)
 
 [![Email](https://img.shields.io/badge/Email-amberbaraya2209%40gmail.com-1A365D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amberbaraya2209@gmail.com)
@@ -43,7 +43,7 @@ Me interesa trabajar en proyectos de software y datos: desde el desarrollo backe
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Datos & BI
+### Datos & POWER BI
 ![SQL](https://img.shields.io/badge/SQL-2C5364?style=for-the-badge&logo=mysql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
