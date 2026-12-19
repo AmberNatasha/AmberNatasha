@@ -9,6 +9,7 @@
 [![Software](https://img.shields.io/badge/Software-Development-1A365D?style=for-the-badge)](#)
 [![Problem Solving](https://img.shields.io/badge/Problem-Solving-2C5364?style=for-the-badge)](#)
 [![Data & POWER BI](https://img.shields.io/badge/Data-%26_POWER_BI-2F855A?style=for-the-badge)](#)
+[![Security](https://img.shields.io/badge/Security-Secure_by_Design-6B46C1?style=for-the-badge)](#)
 [![Quality](https://img.shields.io/badge/Quality-Minded-38A169?style=for-the-badge)](#)
 
 [![Email](https://img.shields.io/badge/Email-amberbaraya2209%40gmail.com-1A365D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amberbaraya2209@gmail.com)
@@ -29,7 +30,21 @@ Me interesa trabajar en proyectos de software y datos: desde el desarrollo backe
 - **Resolución de problemas:** primero busco entender la necesidad; después comparo alternativas y construyo una solución clara y adecuada al contexto.
 - **Herramientas múltiples:** combino tecnologías de desarrollo, datos y colaboración según lo que el proyecto necesite, procurando que las piezas trabajen bien juntas.
 - **Calidad:** valoro el código legible y mantenible, las pruebas y la revisión cuidadosa para entregar resultados confiables.
+- **Seguridad desde el diseño:** considero la protección de datos y la reducción de riesgos desde que se define una solución, no solo al final.
 - **Aprendizaje continuo:** me gusta ampliar mis conocimientos y aplicar lo aprendido de forma práctica.
+
+## 🔐 Ciberseguridad durante todo el desarrollo
+
+Para mí, la ciberseguridad consiste en proteger sistemas, información y personas frente a riesgos y usos no autorizados. Como punto de partida, me gusta pensar en tres objetivos: **confidencialidad** (que los datos solo estén disponibles para quien corresponde), **integridad** (que se mantengan correctos) y **disponibilidad** (que los servicios estén accesibles cuando se necesitan).
+
+Creo que la seguridad debe formar parte de **todo el ciclo de vida del software**, no ser una revisión de último minuto. Integrarla desde el inicio ayuda a detectar riesgos antes, tomar mejores decisiones de diseño y construir confianza. En la práctica, esto significa:
+
+- **Planificar y diseñar:** identificar datos sensibles, posibles amenazas y controles adecuados.
+- **Desarrollar:** validar entradas, aplicar permisos mínimos y proteger credenciales y secretos.
+- **Probar y revisar:** incluir pruebas de seguridad y revisar cambios y dependencias.
+- **Desplegar y mantener:** configurar los entornos con cuidado, actualizar componentes y monitorear para responder a nuevos riesgos.
+
+Es un área en la que sigo aprendiendo; me interesa aplicar estos principios de forma práctica para crear software más seguro, confiable y mantenible.
 
 ## 💻 Tecnologías y herramientas
 
